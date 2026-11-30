@@ -95,6 +95,13 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .meta dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .mocks{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
 .mock{display:grid;gap:8px;min-width:0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.pairhead{grid-column:1/-1;font-size:15px;line-height:1.5;color:var(--mute);margin:0}
+.pairhead b{color:var(--ink,inherit)}
+.ecard.half h3{font-size:20px}
+.ecard.half .mocks{grid-template-columns:1fr}
+.ecard.half .phone{margin:0 auto}
+@media (max-width:900px){.pair{grid-template-columns:1fr}}
 .mock .lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .mock .hint{color:var(--mute);font-size:12px}
 .scr{position:relative;overflow:hidden;background:#fff}
@@ -416,14 +423,14 @@ html{scroll-behavior:smooth}
      audience:'Your usual newsletter list', when:'Sent Sun 29 Nov, 5:45pm',
      flag:'One thing to check: are you happy with the new packages graphic near the bottom? It shows the three packages that earn the VIP gift: Private Chef, Weekend Cook and Stay, and Short Cook and Stay.'},
 
-    {id:'adventures', updated:{at:'2026-11-30T15:16:00+08:00', note:'Version 1 of Wednesday\u2019s email. It\u2019s built from your notes on 30 November in the look of your 14 May newsletter: the same red, black and white, a list of featured classes at the top, then one big photo for each class with its chef and a line from its class page. This version opens with a world map made of spices. Version 2, on the next card, has a different top. Approve the one you prefer.'}, kicker:'Wed 2 Dec', title:'A Gift for the Adventurous Cook, version 1: spice map', file:'e-adventures.html',
+    {id:'adventures', pair:'wed-2-dec', updated:{at:'2026-11-30T15:16:00+08:00', note:'Version 1 of Wednesday\u2019s email. It\u2019s built from your notes on 30 November in the look of your 14 May newsletter: the same red, black and white, a list of featured classes at the top, then one big photo for each class with its chef and a line from its class page. This version opens with a world map made of spices. Version 2, beside it, has a different top. Approve the one you prefer.'}, kicker:'Wed 2 Dec', title:'A Gift for the Adventurous Cook, version 1: spice map', file:'e-adventures.html',
      subject:'We\u2019re going places in 2027, and you\u2019re invited', preheader:'A sneak peek at five culinary adventures we can\u2019t wait to cook with you in 2027.',
      audience:'Your usual newsletter list', when:'Wed 2 Dec, 7:30pm, proposed',
-     flag:'Two versions to choose from: this one and version 2 on the next card. Only the top is different. Approve the one you prefer and I\u2019ll schedule that one. Four things to check on both. 1: your booking form has no box for a gift message, so step 3 asks them to send the message with their receipt. Is that right? 2: is there a last day to email a receipt for the Christmas gift PDF? 3: class names are as they appear on your booking pages (Portuguese & Moroccan Adventure, Pasta the Italian Way). 4: the picture at the very top, a world map made of spices, is one I created for this email. It shows spices and fresh ingredients only, no dishes. Every class photo is yours, from your class pages, your May newsletter and our earlier emails. The gift page in the last picture is a mock-up. If you have better photos for any of the five classes, send them and I\u2019ll swap them in.'},
-    {id:'adventures-v2', updated:{at:'2026-11-30T15:16:00+08:00', note:'Version 2 of Wednesday\u2019s email. Everything is the same as version 1 except the top. This one opens with your Spice Trail photo, with chalk lines I drew around it to carry the plate and skewers past the edge of the picture, and the headline set into the picture. Approve the one you prefer.'}, kicker:'Wed 2 Dec', title:'A Gift for the Adventurous Cook, version 2: chalk drawing', file:'e-adventures-v2.html',
+     flag:'Two versions to choose from: this one and version 2 beside it. Only the top is different. Approve the one you prefer and I\u2019ll schedule that one. Four things to check on both. 1: your booking form has no box for a gift message, so step 3 asks them to send the message with their receipt. Is that right? 2: is there a last day to email a receipt for the Christmas gift PDF? 3: class names are as they appear on your booking pages (Portuguese & Moroccan Adventure, Pasta the Italian Way). 4: the picture at the very top, a world map made of spices, is one I created for this email. It shows spices and fresh ingredients only, no dishes. Every class photo is yours, from your class pages, your May newsletter and our earlier emails. The gift page in the last picture is a mock-up. If you have better photos for any of the five classes, send them and I\u2019ll swap them in.'},
+    {id:'adventures-v2', pair:'wed-2-dec', updated:{at:'2026-11-30T15:16:00+08:00', note:'Version 2 of Wednesday\u2019s email. Everything is the same as version 1 except the top. This one opens with your Spice Trail photo, with chalk lines I drew around it to carry the plate and skewers past the edge of the picture, and the headline set into the picture. Approve the one you prefer.'}, kicker:'Wed 2 Dec', title:'A Gift for the Adventurous Cook, version 2: chalk drawing', file:'e-adventures-v2.html',
      subject:'We\u2019re going places in 2027, and you\u2019re invited', preheader:'A sneak peek at five culinary adventures we can\u2019t wait to cook with you in 2027.',
      audience:'Your usual newsletter list', when:'Wed 2 Dec, 7:30pm, proposed',
-     flag:'Two versions to choose from: this one and version 1 on the card before. Only the top is different. Approve the one you prefer and I\u2019ll schedule that one. The checks listed on version 1 apply to both. In this version the picture at the top is your own Spice Trail photo, and the chalk lines around it are drawn by me. The photo itself isn\u2019t changed, and it\u2019s the same photo as the Spice Trail class further down.'},
+     flag:'Two versions to choose from: this one and version 1 beside it. Only the top is different. Approve the one you prefer and I\u2019ll schedule that one. The checks listed on version 1 apply to both. In this version the picture at the top is your own Spice Trail photo, and the chalk lines around it are drawn by me. The photo itself isn\u2019t changed, and it\u2019s the same photo as the Spice Trail class further down.'},
     {id:'bigger-gift', updated:{at:'2026-11-18T14:50:00+08:00', note:'Moved to Wednesday 2 December, as you asked. Earlier: your MICHELIN Key badge is in, under the headline. And as Daniel suggested, our pick is now the new $190 Fully Flexible Around the World voucher, with your hook: any class, any cuisine, or upgrade to a package when they book. Everything else is as you approved it.'}, kicker:'On hold', title:'The MICHELIN Key gift', file:'e-bigger-gift.html',
      subject:'Our villas have been awarded a MICHELIN Key', preheader:'Our villas have been awarded a MICHELIN Key. Plus a class voucher for everyone on your list, and one week left on your VIP gift.',
      audience:'Your usual newsletter list', when:'On hold, not scheduled',
@@ -530,7 +537,7 @@ html{scroll-behavior:smooth}
       window.addEventListener('resize', fit); f.addEventListener('load', fit); requestAnimationFrame(fit);
       return box;
     }
-    mocks.appendChild(mock('phone')); mocks.appendChild(mock('desk')); c.appendChild(mocks);
+    mocks.appendChild(mock('phone')); if (!m.pair) mocks.appendChild(mock('desk')); c.appendChild(mocks);
     if (m.flag) c.appendChild(el('div', 'flag', m.flag));
     var resp = el('div', 'respond'); resp.style.display = 'grid'; resp.style.gap = '10px';
     var lab = el('label', '', 'Notes or changes'); var ta = document.createElement('textarea'); ta.id = 'note-' + m.id;
@@ -554,7 +561,12 @@ html{scroll-behavior:smooth}
       if (await post('changes', m.id, {label: m.title, note: t}, err)) ta.value = '';
       bs.textContent = 'Send my notes'; bs.disabled = false;
     });
-    cards.appendChild(c);
+    if (m.pair){
+      c.classList.add('half');
+      var pw = document.getElementById('pair-' + m.pair);
+      if (!pw){ pw = el('div', 'pair'); pw.id = 'pair-' + m.pair; var ph = el('p', 'pairhead'); ph.innerHTML = '<b>Wednesday 2 December: two versions of the same email.</b> Only the top is different. Approve the one you prefer.'; pw.appendChild(ph); cards.appendChild(pw); }
+      pw.appendChild(c);
+    } else cards.appendChild(c);
   });
 
   /* three minutes for me */
