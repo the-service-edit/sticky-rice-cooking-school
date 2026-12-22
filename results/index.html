@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Your November and December results: Sticky Rice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F4EC; --ink:#1B1512; --brown:#3A2E25; --off:#F1EDE2; --mute:#6B5F54; --line:#DED6C8;
+  --card:#FFFDF8; --bar:#A8452B; --track:#EFE8DA; --band-text:#E6DFD2;
+  --sans:Geist,'Helvetica Neue',Arial,sans-serif; --mono:'Geist Mono',ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.band{background:var(--brown);color:var(--off)}
+header .wrap{padding-block:26px 44px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--band-text)}
+h1{margin:0;font-size:clamp(34px,6.4vw,60px);line-height:.98;letter-spacing:-.035em;font-weight:600;text-wrap:balance;max-width:16ch}
+header p{margin:18px 0 0;max-width:58ch;color:var(--band-text);font-size:17px}
+.stats{margin-top:34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(241,237,226,.18);border-radius:12px;overflow:hidden}
+.stat{background:var(--brown);padding:16px 16px 18px}
+.stat b{display:block;font-size:clamp(28px,4vw,38px);line-height:1;letter-spacing:-.03em;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--band-text);line-height:1.35}
+main .wrap{padding-block:52px 72px;display:grid;gap:64px}
+main .wrap > *{min-width:0}
+h2{margin:0 0 6px;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.025em;font-weight:600;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+h2 .n{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:500}
+.lead{margin:0 0 24px;color:var(--mute);max-width:64ch}
+/* bar list */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 20px}
+.row{display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr) 52px;gap:16px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .lab{font-size:14px;line-height:1.3}
+.row .lab b{display:block;font-family:var(--mono);font-weight:500;font-size:12px;color:var(--mute)}
+.track{height:22px;background:var(--track);border-radius:4px;position:relative}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:0 4px 4px 0}
+.row .val{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.row:hover .fill,.row:focus-within .fill{background:#8F3A24}
+.cap{font-size:13px;color:var(--mute);margin:10px 2px 0}
+/* email cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:150px minmax(0,1fr)}
+.card figure{margin:0;background:var(--track);border-right:1px solid var(--line)}
+.card img{display:block;width:100%;height:auto}
+.card .body{padding:16px 18px 18px}
+.when{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.02em}
+.card h3{margin:4px 0 12px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.nums div{background:var(--paper);border-radius:8px;padding:7px 9px}
+.nums b{display:block;font-size:18px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.nums span{font-size:12px;color:var(--mute)}
+.card p{margin:0 0 8px;font-size:14px;line-height:1.45}
+.card p:last-child{margin-bottom:0}
+.card p em{font-style:normal;font-weight:600}
+.best{outline:2px solid var(--bar);outline-offset:-2px}
+.flag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--bar);border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.note{background:var(--off);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:14px;color:var(--mute);margin-top:18px;max-width:78ch}
+.note b{color:var(--ink)}
+/* learned */
+.learn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;counter-reset:l}
+.learn div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.learn h3{margin:0 0 8px;font-size:18px;letter-spacing:-.015em;line-height:1.25}
+.learn h3::before{counter-increment:l;content:counter(l,decimal-leading-zero);display:block;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--bar);margin-bottom:6px}
+.learn p{margin:0;font-size:15px}
+.welcome{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+.welcome .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.welcome p{margin:0 0 10px}
+.welcome p:last-child{margin:0}
+.thanks{background:var(--brown);color:var(--off);border-radius:16px;padding:30px 28px}
+.thanks h2{color:#fff}
+.thanks p{margin:0 0 12px;max-width:62ch;color:var(--band-text);font-size:17px}
+.thanks p:last-child{margin:0;color:#fff;font-weight:600}
+.fine{font-size:13px;color:var(--mute);max-width:78ch}
+.fine p{margin:0 0 8px}
+footer .wrap{padding-block:16px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;font-size:13px;color:var(--band-text)}
+@media (max-width:860px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards,.learn,.welcome{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .row{grid-template-columns:minmax(0,1fr) 44px;gap:6px 12px}
+  .row .lab{grid-column:1 / -1}
+  .card{grid-template-columns:112px minmax(0,1fr)}
+  .card .body{padding:14px}
+  .nums{grid-template-columns:minmax(0,1fr)}
+  .nums div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:5px 8px}
+  .nums b{font-size:16px}
+}
+@media print{body{background:#fff}.card,.learn div,.bars{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap">
+  <div class="top"><span>Sticky Rice Cooking School &times; The Service Edit</span><span>8 November to 21 December 2026</span></div>
+  <h1>Your November and December, in numbers</h1>
+  <p>Eight newsletters and a new welcome email in six weeks. Here&rsquo;s what each one did, what moved on your booking site afterwards, and what your food lovers told us with their clicks.</p>
+  <div class="stats">
+    <div class="stat"><b>8</b><span>newsletters sent to your whole list</span></div>
+    <div class="stat"><b>15,700</b><span>people reached by each email, on average</span></div>
+    <div class="stat"><b>38%</b><span>average open rate across the eight</span></div>
+    <div class="stat"><b>1,212</b><span>clicks through to your site, counting each person once per email</span></div>
+  </div>
+</div></header>
+
+<main><div class="wrap">
+
+<section aria-labelledby="clicks-h">
+  <h2 id="clicks-h"><span class="n">01</span>Who clicked, email by email</h2>
+  <p class="lead">People who clicked at least one link in each email. The emails that offered a choice of classes drew the most.</p>
+  <div class="bars" role="list">
+    <div class="row" role="listitem" tabindex="0" title="134 people clicked, 0.83% of 16,167 reached"><div class="lab"><b>Sun 8 Nov</b>The perfect Christmas gift</div><div class="track"><div class="fill" style="width:44.7%"></div></div><div class="val">134</div></div>
+    <div class="row" role="listitem" tabindex="0" title="173 people clicked, 1.08% of 16,093 reached"><div class="lab"><b>Sun 15 Nov</b>Cook with us before Christmas</div><div class="track"><div class="fill" style="width:57.7%"></div></div><div class="val">173</div></div>
+    <div class="row" role="listitem" tabindex="0" title="216 people clicked, 1.32% of 16,319 reached"><div class="lab"><b>Sun 22 Nov</b>Psst&hellip; we squeezed in 2 more</div><div class="track"><div class="fill" style="width:72%"></div></div><div class="val">216</div></div>
+    <div class="row" role="listitem" tabindex="0" title="72 people clicked, 0.46% of 15,671 reached"><div class="lab"><b>Sun 29 Nov</b>After Friday, this menu is gone</div><div class="track"><div class="fill" style="width:24%"></div></div><div class="val">72</div></div>
+    <div class="row" role="listitem" tabindex="0" title="300 people clicked, 1.93% of 15,566 reached"><div class="lab"><b>Wed 2 Dec</b>We&rsquo;re going places in 2027</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val">300</div></div>
+    <div class="row" role="listitem" tabindex="0" title="59 people clicked, 0.38% of 15,426 reached"><div class="lab"><b>Wed 9 Dec</b>Save $75 on a Summer Sunday</div><div class="track"><div class="fill" style="width:19.7%"></div></div><div class="val">59</div></div>
+    <div class="row" role="listitem" tabindex="0" title="100 people clicked, 0.66% of 15,256 reached"><div class="lab"><b>Wed 16 Dec</b>Pasta, Pinot &amp; Pillow Talk</div><div class="track"><div class="fill" style="width:33.3%"></div></div><div class="val">100</div></div>
+    <div class="row" role="listitem" tabindex="0" title="158 people clicked so far, 1.05% of 15,116 reached"><div class="lab"><b>Mon 21 Dec</b>Where will you cook first in 2027?</div><div class="track"><div class="fill" style="width:52.7%"></div></div><div class="val">158</div></div>
+  </div>
+  <p class="cap">From GoHighLevel on 23 December 2026. The 21 December email is still being opened, so its numbers will grow.</p>
+</section>
+
+<section aria-labelledby="emails-h">
+  <h2 id="emails-h"><span class="n">02</span>The eight emails</h2>
+  <p class="lead">Each one as it landed in inboxes, with what people clicked and what moved on your booking site afterwards.</p>
+  <div class="cards">
+
+    <article class="card"><figure><img src="img/email-1.jpg" alt="The top of the 8 November email: The Perfect Christmas Gift, and a Free Class for You" loading="lazy"></figure><div class="body">
+      <div class="when">Sunday 8 November</div><h3>The perfect Christmas gift, and a free class for you</h3>
+      <div class="nums"><div><b>41.7%</b><span>opened</span></div><div><b>134</b><span>clicked</span></div><div><b>145</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> the gift voucher page, by 92 people.</p>
+      <p><em>Afterwards:</em> your first package voucher with the VIP gift sold the next day.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-2.jpg" alt="The top of the 15 November email: Cook With Us Before Christmas" loading="lazy"></figure><div class="body">
+      <div class="when">Sunday 15 November</div><h3>Cook with us before Christmas</h3>
+      <div class="nums"><div><b>40.1%</b><span>opened</span></div><div><b>173</b><span>clicked</span></div><div><b>175</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> your class calendar (69 people), Essential Japanese (34) and Essential Thai Adventure (32).</p>
+      <p><em>Afterwards:</em> about $4,000 in new online sales in the three days after, including 4 vouchers, from your figures. One reader opened this email and then booked 6 places in a January class.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-3.jpg" alt="The top of the 22 November email: Just 2 More Sessions of Our Best Sellers" loading="lazy"></figure><div class="body">
+      <div class="when">Sunday 22 November</div><h3>Psst&hellip; we squeezed in 2 more</h3>
+      <div class="nums"><div><b>38.2%</b><span>opened</span></div><div><b>216</b><span>clicked</span></div><div><b>115</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> the final Mastering Thai for Everyday on 4 December (75 people on its main link) and the extra Asado &amp; Fire on 19 December (57).</p>
+      <p><em>Afterwards:</em> unsubscribes dropped to 115, from 175 the week before.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-4.jpg" alt="The top of the 29 November email: The Final Mastering Thai for Everyday" loading="lazy"></figure><div class="body">
+      <div class="when">Sunday 29 November</div><h3>After Friday, this menu is gone</h3>
+      <div class="nums"><div><b>38.2%</b><span>opened</span></div><div><b>72</b><span>clicked</span></div><div><b>135</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> the gift voucher page (26 people) and Mastering Thai for Everyday (17).</p>
+      <p><em>Afterwards:</em> this is where you spotted that gift and MICHELIN Key messages were everywhere, and we changed direction to the food.</p>
+    </div></article>
+
+    <article class="card best"><figure><img src="img/email-5.jpg" alt="The top of the 2 December email: Explore the world through food, with a world map made of spices" loading="lazy"></figure><div class="body">
+      <div class="when">Wednesday 2 December <span class="flag">Most clicked</span></div><h3>We&rsquo;re going places in 2027, and you&rsquo;re invited</h3>
+      <div class="nums"><div><b>38.6%</b><span>opened</span></div><div><b>300</b><span>clicked</span></div><div><b>158</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> Pasta the Italian Way (67 people on its main link), Portuguese &amp; Moroccan Adventure (62), Asado &amp; Fire (57), Spice Trail (53) and Middle Eastern Mezze (52).</p>
+      <p><em>Afterwards:</em> your idea to make it all about the 2027 classes gave us the best result of the series.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-6.jpg" alt="The top of the 9 December email: Summer Sunday Sessions, Selling Fast" loading="lazy"></figure><div class="body">
+      <div class="when">Wednesday 9 December</div><h3>Selling Fast: Save $75 on a Summer Sunday</h3>
+      <div class="nums"><div><b>38.3%</b><span>opened</span></div><div><b>59</b><span>clicked</span></div><div><b>175</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> your villas page (29 people) and the villa booking link for each Sunday.</p>
+      <p><em>Afterwards:</em> 31 January, the most clicked Sunday, went from 3 villas free to 2 in the days after.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-7.jpg" alt="The top of the 16 December email: Pasta, Pinot and Pillow Talk" loading="lazy"></figure><div class="body">
+      <div class="when">Wednesday 16 December</div><h3>Pasta, Pinot &amp; Pillow Talk</h3>
+      <div class="nums"><div><b>37.1%</b><span>opened</span></div><div><b>100</b><span>clicked</span></div><div><b>142</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> the ravioli workshop with Chef Luca, and the villas for 17 February.</p>
+      <p><em>Afterwards:</em> the workshop went from 18 seats left the day before the send to 10 today. Zen and Yoko are booked for the night of 17 February, so Bali is the last villa.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-8.jpg" alt="The top of the 21 December email: Your First Food Trip of 2027 Starts 15 January" loading="lazy"></figure><div class="body">
+      <div class="when">Monday 21 December</div><h3>Where will you cook first in 2027?</h3>
+      <div class="nums"><div><b>33.3%</b><span>opened so far</span></div><div><b>158</b><span>clicked so far</span></div><div><b>110</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> Tasting Asia (24 people on See the menu) and The Best Tastes of Asia (19).</p>
+      <p><em>Afterwards:</em> 15 seats in January classes went in the 40 hours after the send: Asian Adventure 2 (7), The Best Tastes of Asia (5), Tasting Asia (2) and Tasting Thailand (1).</p>
+    </div></article>
+
+  </div>
+  <div class="note"><b>A note on bookings.</b> Your booking system doesn&rsquo;t record where a booking came from, so we can&rsquo;t say for certain which bookings came from an email and which from your socials, your website or a phone call. What&rsquo;s above is what moved after each send, from your booking pages and the figures you shared with me.</div>
+</section>
+
+<section aria-labelledby="learn-h">
+  <h2 id="learn-h"><span class="n">03</span>What we learned</h2>
+  <p class="lead">Six weeks of sends told us a lot about your food lovers. This is what I&rsquo;d build on.</p>
+  <div class="learn">
+    <div><h3>Your food lovers click on classes</h3><p>The four emails that offered a choice of classes drew 173, 216, 300 and 158 people. The two built around a single offer drew 72 and 59. When people can browse menus and dates, they click.</p></div>
+    <div><h3>One clear date moves bookings</h3><p>Pasta, Pinot &amp; Pillow Talk drew fewer clicks, but it had one date, one workshop and three villas. Eight workshop seats and two of the three villas have gone since.</p></div>
+    <div><h3>Gift messages wore thin by late November</h3><p>92 people clicked the gift voucher page on 8 November. By 29 November it was 26. You called it on 30 November, and the switch to food and travel gave us our best email two days later.</p></div>
+    <div><h3>Your list needs some care</h3><p>About 14,000 of your 29,500 contacts are skipped every send because they&rsquo;ve unsubscribed or their address no longer works, and about 200 more bounce each time. 1,155 people unsubscribed across the eight emails, between 0.7% and 1.1% a send, and we sent eight emails in six weeks.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="welcome-h">
+  <h2 id="welcome-h"><span class="n">04</span>The welcome email, and who isn&rsquo;t on your list</h2>
+  <div class="welcome">
+    <div class="panel">
+      <p>Your welcome email has been live since 10 November for everyone who joins through your website footer or pop-up. It has gone to three new subscribers so far, and two of them opened it.</p>
+      <p>When we checked the buyers in the sales screenshot you sent on 1 December against your email list, most of them weren&rsquo;t on it. The people already booking with you are the ones most likely to book again, so this is the biggest gap I found.</p>
+    </div>
+    <div class="panel">
+      <p><b>Your list, every send</b></p>
+      <p>29,500 contacts<br>about 14,000 skipped<br>about 15,700 reached<br>about 38% opened</p>
+    </div>
+  </div>
+</section>
+
+<section class="thanks" aria-labelledby="thanks-h">
+  <h2 id="thanks-h">Thank you, Claire</h2>
+  <p>Thank you for letting me be part of your team for the busiest weeks of your year. Your notes made every email better, and the ideas that worked best were often yours.</p>
+  <p>Merry Christmas to you, Daniel and everyone at Sticky Rice.</p>
+  <p>Mel</p>
+</section>
+
+<section class="fine" aria-label="How to read these numbers">
+  <p><b>How to read these numbers.</b> All email figures are from GoHighLevel on 23 December 2026. &ldquo;Clicked&rdquo; is the number of people who clicked at least one link, so a person who clicked twice counts once. Open rates are generous: Apple Mail opens emails on its own, and some workplace email systems click links to check them before a person does. Clicks are the better guide.</p>
+  <p>Seats are from your booking pages: the day before each send and on 23 December. Sales figures are the ones you shared with me by email.</p>
+</section>
+
+</div></main>
+
+<footer class="band"><div class="wrap"><span>Mel Cox &middot; The Service Edit &middot; Perth, WA</span><span>hello@theserviceedit.com &middot; theserviceedit.com</span></div></footer>
+</body>
+</html>
